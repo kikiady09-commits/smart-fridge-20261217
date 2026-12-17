@@ -4,9 +4,11 @@
 [![rank](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/kikiady09-commits/smart-fridge-20261217/rank.svg)](https://make.fun/bounty/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
 [![reward](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/kikiady09-commits/smart-fridge-20261217/reward.svg)](https://make.fun/bounty/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
 
-A tiny program (`main.ts`) that writes one sentence to `entry.txt`: the
-message a smart fridge sends the family group chat after the fourth door
-opening at 2 AM. Entry for the make.fun bounty above.
+One small TypeScript program, one sentence of fridge judgement.
+`main.ts` writes a single line to `entry.txt`: the group-chat message
+a smart fridge sends after the fourth door opening at 2 AM, when the
+repeat visitor finally earns loyalty status and a very familiar prize.
+Built for the make.fun bounty linked above.
 
 ## Run it
 
